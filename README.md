@@ -22,6 +22,8 @@ from Baron Bramble.
 
 Download `KipQuest-1.0.0-windows.zip` from [Releases](../../releases/latest) or from https://lambdast.itch.io/kips-quest, unzip it and run `KipQuest.exe`. Nothing to install. It needs the Microsoft Edge WebView2 Runtime, which comes with Windows 10 and 11.
 
+The manual (story, controls, items and worlds) is `KipQuest-1.0.0-manual.pdf`, in the same places.
+
 Progress is saved by itself, in one of five files.
 
 ## Controls
