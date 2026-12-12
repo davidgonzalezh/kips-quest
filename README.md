@@ -20,9 +20,7 @@ from Baron Bramble.
 
 ## Play
 
-- **In the browser:** https://lambdast.itch.io/kips-quest or https://davidgonzalezh.github.io/kip-quest-play/ (also on phones and tablets, with touch buttons).
-- **Windows:** download `KipQuest-1.0.0-windows.zip` from [Releases](../../releases/latest), unzip it and run `KipQuest.exe`. Nothing to install. It needs the Microsoft Edge WebView2 Runtime, which comes with Windows 10 and 11.
-- **Browser, offline:** download `kip-quest-1.0.0.html` from [Releases](../../releases/latest) and open it in Chrome, Edge or Firefox.
+Download `KipQuest-1.0.0-windows.zip` from [Releases](../../releases/latest) or from https://lambdast.itch.io/kips-quest, unzip it and run `KipQuest.exe`. Nothing to install. It needs the Microsoft Edge WebView2 Runtime, which comes with Windows 10 and 11.
 
 Progress is saved by itself, in one of five files.
 
